@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Star Vault — an escape room</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #070b18;
+    font-family: Georgia, "Times New Roman", serif;
+    overflow: hidden;
+  }
+  #stage {
+    position: absolute; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+    background:
+      radial-gradient(1200px 500px at 50% 30%, #16244d 0%, #070b18 70%);
+  }
+  canvas {
+    display: block;
+    box-shadow: 0 24px 80px rgba(0,0,0,.75), 0 0 0 1px #2c3d6e;
+    border-radius: 6px;
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="480"></canvas>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
